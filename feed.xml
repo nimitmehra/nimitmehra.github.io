@@ -3,12 +3,39 @@
     <title>Nimit Mehra</title>
     <link href="https://nimitmehra.com/feed.xml" rel="self" />
     <link href="https://nimitmehra.com" />
-    <updated>2026-10-17T15:19:57+05:30</updated>
+    <updated>2026-11-30T09:45:32+05:30</updated>
     <author>
         <name>Nimit Mehra</name>
     </author>
     <id>https://nimitmehra.com</id>
 
+    <entry>
+        <title>On AI Psychosis</title>
+        <author>
+            <name>Nimit Mehra</name>
+        </author>
+        <link href="https://nimitmehra.com/blog/on-ai-psychosis/"/>
+        <id>https://nimitmehra.com/blog/on-ai-psychosis/</id>
+
+        <updated>2026-11-30T09:45:32+05:30</updated>
+            <summary type="html">
+                <![CDATA[
+                    I consider myself an AI power user. I try every new model update. I vibe-code new things with it and update projects made with the last update. But I never put my work out in front of people. In my mind, I am one of the greats of the AI&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>I consider myself an AI power user. I try every new model update. I vibe-code new things with it and update projects made with the last update. But I never put my work out in front of people. In my mind, I am one of the greats of the AI development era (key operating word: " in my mind"). To the outside world, I am ... absent. </p>
+<p>This is similar to how I consume information.  I scrounge various sources - X, YouTube, Hacker News, Product Hunt, FT, YC Book Club- and then form an opinion. I keep the opinion to myself. I don't usually publish anything, put out my point of view, and very rarely trade on it. I act like a consumer of information, feeling happy that I can sound smart in a group of people. </p>
+<p>While I was feeling puffed up by my supposed intellectual superiority, I happened to go to a family function. As usually happens at parties, you sometimes eventually find yourself in a situation where people you normally hang out with are busy, and you need to make small talk with others. For me, this was my wife's grandpa. A jolly old fellow who likes to make jokes, watches the news all day and is extremely hard of hearing. So every sentence needs to be repeated about three times, and the volume needs to be so high that the neighbours should be able to hear the conversation without straining their ears on the wall. </p>
+<p>So there I was, newly armed with my intellectual arsenal, trying to impress my wife's grandfather ( and get brownie points with my wife). I started talking to him about cricket, then politics and then world affairs. I had to repeat the question three times, and then repeat my answers to his statements the same number of times, all while shouting at the top of my voice. He, on the other hand, maintained the visage of a Buddhist monk answering an apprentice. </p>
+<p>After some time, I noticed that he, who watches TV news all day, had 80% of the information I had. My intellectual superpower was just a few names and esoteric details. Like an annoying quizzer from Padma Sheshadri Bal Bharti who memorises the name of the slipper worn by the three hundred and forty-first companion of Mahatma Gandhi on the Dandi March and then walks around annoyed because it was not asked, I too was taken aback that I was not being asked whether P = NP or not.</p>
+<p>Worse, it dawned on me that with all the vibe coding, AI psychosis and doom-scrolling Twitter, I was becoming him - a retired professional consuming information to pass the time. Somewhere in my head, I heard the glass cracking. I like to think it was the bubble I had built for myself popping, but it may very well be the neighbour's glass door cracking due to their leaning on it.</p>
+<p>I realised I am too young, too innocent, having still functioning ears and slightly more hair on the head, to be retired. And decided that, from vibe coding... I will now bore people with hot takes publishing!</p>
+<p>So, ummm .... welcome to my channel?</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Coolness that once was</title>
         <author>
@@ -313,30 +340,6 @@
 <p>I may probably update this post in twenty years about how the first and third kinds fared. As of now, the only learning I can share is - two kinds of people go to an institution - those by whose name the institution is known and those who are known by the name of their institution. </p>
 <p>Always try to be the first kind!</p>
 <figure class="post__image"><img loading="lazy"  src="https://nimitmehra.com/media/posts/78/indianeagle_a_water_colour_style_painting_shoing_headshot_of__3fbccc6d-ab69-420e-856a-701dfe28a2ce_1.png" alt="A man graduatin from college holding his degree" width="1024" height="1024" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://nimitmehra.com/media/posts/78/responsive/indianeagle_a_water_colour_style_painting_shoing_headshot_of__3fbccc6d-ab69-420e-856a-701dfe28a2ce_1-xs.png 640w ,https://nimitmehra.com/media/posts/78/responsive/indianeagle_a_water_colour_style_painting_shoing_headshot_of__3fbccc6d-ab69-420e-856a-701dfe28a2ce_1-sm.png 768w ,https://nimitmehra.com/media/posts/78/responsive/indianeagle_a_water_colour_style_painting_shoing_headshot_of__3fbccc6d-ab69-420e-856a-701dfe28a2ce_1-md.png 1024w ,https://nimitmehra.com/media/posts/78/responsive/indianeagle_a_water_colour_style_painting_shoing_headshot_of__3fbccc6d-ab69-420e-856a-701dfe28a2ce_1-lg.png 1366w ,https://nimitmehra.com/media/posts/78/responsive/indianeagle_a_water_colour_style_painting_shoing_headshot_of__3fbccc6d-ab69-420e-856a-701dfe28a2ce_1-xl.png 1600w ,https://nimitmehra.com/media/posts/78/responsive/indianeagle_a_water_colour_style_painting_shoing_headshot_of__3fbccc6d-ab69-420e-856a-701dfe28a2ce_1-2xl.png 1920w"></figure>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>On Failing While Trying</title>
-        <author>
-            <name>Nimit Mehra</name>
-        </author>
-        <link href="https://nimitmehra.com/blog/on-failing-while-trying/"/>
-        <id>https://nimitmehra.com/blog/on-failing-while-trying/</id>
-
-        <updated>2025-10-16T11:18:39+05:30</updated>
-            <summary type="html">
-                <![CDATA[
-                    I had started preparing for JEE in eleventh grade. I had done pretty well in the tenth standard, exceeding even my own expectations. So when I came in eleventh, I expected myself to do similarly well. I was completely wrong. The thing was that by the end of the tenth&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>I had started preparing for JEE in eleventh grade. I had done pretty well in the tenth standard, exceeding even my own expectations. So when I came in eleventh, I expected myself to do similarly well. I was completely wrong. </p>
-<p>The thing was that by the end of the tenth standard, I had practised the questions so many times that I knew the answer many times before even reading the full question. Obviously, when the grade changed, I had to start from zero, learn new concepts, make mistakes, learn from them, absorb the concepts and then master them. But my ego and the image of invincibility and false genius I had made up in my mind did not let me make mistakes. It did not let me introspect and hence did not let me grow. I did rectify it a bit next year, but the lesson remained. </p>
-<p>I have seen this pattern repeat more times than I can count. Whenever a successful person is given a new domain, there is a high probability that he/she will fail. The failure has more to do with the ego than with anything else. The previous success has built an aura of invincibility around them. The internal dialogue is that they are better than the next person. They are unwilling to learn, exposing their vulnerability and making mistakes. More often than not they go back to what they were doing. </p>
-<p>But real growth happens by making mistakes and learning from them. One should be willing to fail miserably in practice and get better, rather than fail on the stage itself. It is a lesson which I took to the heart. While I tend to forget it from time to time ( expertise is its own coccoon) I remember the time I was 16 and get back to being open to make mistakes and learn from them. </p>
-<figure class="post__image"><img loading="lazy"  src="https://nimitmehra.com/media/posts/77/indianeagle_a_cartoon_in_pixar_style_of_a_child_falling_of_a__b5ce68d0-238b-48d8-bd04-1f8c43ede52a_3.png" alt="A boy falling from the bike while riding" width="1024" height="1024" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://nimitmehra.com/media/posts/77/responsive/indianeagle_a_cartoon_in_pixar_style_of_a_child_falling_of_a__b5ce68d0-238b-48d8-bd04-1f8c43ede52a_3-xs.png 640w ,https://nimitmehra.com/media/posts/77/responsive/indianeagle_a_cartoon_in_pixar_style_of_a_child_falling_of_a__b5ce68d0-238b-48d8-bd04-1f8c43ede52a_3-sm.png 768w ,https://nimitmehra.com/media/posts/77/responsive/indianeagle_a_cartoon_in_pixar_style_of_a_child_falling_of_a__b5ce68d0-238b-48d8-bd04-1f8c43ede52a_3-md.png 1024w ,https://nimitmehra.com/media/posts/77/responsive/indianeagle_a_cartoon_in_pixar_style_of_a_child_falling_of_a__b5ce68d0-238b-48d8-bd04-1f8c43ede52a_3-lg.png 1366w ,https://nimitmehra.com/media/posts/77/responsive/indianeagle_a_cartoon_in_pixar_style_of_a_child_falling_of_a__b5ce68d0-238b-48d8-bd04-1f8c43ede52a_3-xl.png 1600w ,https://nimitmehra.com/media/posts/77/responsive/indianeagle_a_cartoon_in_pixar_style_of_a_child_falling_of_a__b5ce68d0-238b-48d8-bd04-1f8c43ede52a_3-2xl.png 1920w"></figure>
             ]]>
         </content>
     </entry>
